@@ -1,0 +1,133 @@
+Supplementary check: unmodified realtime_rollout, no robot, all inputs from author repo.
+2026-12-19T15:06:31+08:00
+threshold=0.5 InD_cases n=31
+case 0 target 0  matched episode: 0, local frame: 2, global frame: 2, sim: 0.999
+case 1 target 1  matched episode: 1, local frame: 4, global frame: 239, sim: 1.000
+case 2 target 2  matched episode: 2, local frame: 0, global frame: 440, sim: 0.999
+case 3 target 3  matched episode: 3, local frame: 0, global frame: 621, sim: 0.999
+case 4 target 4  matched episode: 4, local frame: 1, global frame: 807, sim: 0.999
+case 5 target 5  matched episode: 5, local frame: 1, global frame: 1004, sim: 0.999
+case 6 target 6  matched episode: 6, local frame: 5, global frame: 1155, sim: 0.998
+case 7 target 7  matched episode: 7, local frame: 1, global frame: 1274, sim: 0.999
+case 8 target 8  matched episode: 8, local frame: 1, global frame: 1424, sim: 0.998
+case 9 target 9  matched episode: 9, local frame: 3, global frame: 1586, sim: 0.999
+case 10 target 10  matched episode: 10, local frame: 6, global frame: 1760, sim: 0.999
+case 11 target 11  matched episode: 11, local frame: 0, global frame: 1940, sim: 0.999
+case 12 target 12  matched episode: 12, local frame: 0, global frame: 2103, sim: 0.998
+case 13 target 13  matched episode: 13, local frame: 2, global frame: 2279, sim: 0.996
+case 14 target 14  matched episode: 14, local frame: 2, global frame: 2480, sim: 0.999
+case 15 target 15  matched episode: 15, local frame: 5, global frame: 2634, sim: 1.000
+case 16 target 16  matched episode: 16, local frame: 8, global frame: 2793, sim: 0.999
+case 17 target 17  matched episode: 17, local frame: 1, global frame: 2981, sim: 1.000
+case 18 target 18  matched episode: 18, local frame: 4, global frame: 3224, sim: 1.000
+case 19 target 19  matched episode: 19, local frame: 1, global frame: 3402, sim: 0.999
+case 20 target 20  matched episode: 20, local frame: 0, global frame: 3583, sim: 0.999
+case 21 target 21  matched episode: 21, local frame: 0, global frame: 3802, sim: 0.999
+case 22 target 22  matched episode: 22, local frame: 10, global frame: 4027, sim: 0.999
+case 23 target 23  matched episode: 23, local frame: 0, global frame: 4223, sim: 0.990
+case 24 target 24  matched episode: 24, local frame: 2, global frame: 4407, sim: 1.000
+case 25 target 25  matched episode: 25, local frame: 0, global frame: 4585, sim: 0.997
+case 26 target 26  matched episode: 26, local frame: 5, global frame: 4744, sim: 0.999
+case 27 target 27  matched episode: 27, local frame: 4, global frame: 4970, sim: 0.999
+case 28 target 28  matched episode: 28, local frame: 1, global frame: 5181, sim: 0.999
+case 29 target 29  matched episode: 29, local frame: 5, global frame: 5384, sim: 1.000
+case 30 target 30  matched episode: 30, local frame: 5, global frame: 5590, sim: 1.000
+threshold=0.5 OoD_cases n=8
+case 0 target 5  matched episode: 5, local frame: 1, global frame: 1004, sim: 0.974
+case 1 target 5  matched episode: 5, local frame: 0, global frame: 1003, sim: 0.954
+case 2 target 5  matched episode: 5, local frame: 1, global frame: 1004, sim: 0.961
+case 3 target 5  matched episode: 5, local frame: 0, global frame: 1003, sim: 0.945
+case 4 target 5  matched episode: 5, local frame: 4, global frame: 1007, sim: 0.922
+case 5 target 5  matched episode: 5, local frame: 4, global frame: 1007, sim: 0.833
+case 6 target 5  matched episode: 7, local frame: 12, global frame: 1285, sim: 0.587
+case 7 target 5  matched episode: 6, local frame: 0, global frame: 1150, sim: 0.622
+threshold=0.75 InD_cases n=31
+case 0 target 0  matched episode: 0, local frame: 2, global frame: 2, sim: 0.999
+case 1 target 1  matched episode: 1, local frame: 4, global frame: 239, sim: 1.000
+case 2 target 2  matched episode: 2, local frame: 0, global frame: 440, sim: 0.999
+case 3 target 3  matched episode: 3, local frame: 0, global frame: 621, sim: 0.999
+case 4 target 4  matched episode: 4, local frame: 1, global frame: 807, sim: 0.999
+case 5 target 5  matched episode: 5, local frame: 1, global frame: 1004, sim: 0.999
+case 6 target 6  matched episode: 6, local frame: 5, global frame: 1155, sim: 0.998
+case 7 target 7  matched episode: 7, local frame: 1, global frame: 1274, sim: 0.999
+case 8 target 8  matched episode: 8, local frame: 1, global frame: 1424, sim: 0.998
+case 9 target 9  matched episode: 9, local frame: 3, global frame: 1586, sim: 0.999
+case 10 target 10  matched episode: 10, local frame: 6, global frame: 1760, sim: 0.999
+case 11 target 11  matched episode: 11, local frame: 0, global frame: 1940, sim: 0.999
+case 12 target 12  matched episode: 12, local frame: 0, global frame: 2103, sim: 0.998
+case 13 target 13  matched episode: 13, local frame: 2, global frame: 2279, sim: 0.996
+case 14 target 14  matched episode: 14, local frame: 2, global frame: 2480, sim: 0.999
+case 15 target 15  matched episode: 15, local frame: 5, global frame: 2634, sim: 1.000
+case 16 target 16  matched episode: 16, local frame: 8, global frame: 2793, sim: 0.999
+case 17 target 17  matched episode: 17, local frame: 1, global frame: 2981, sim: 1.000
+case 18 target 18  matched episode: 18, local frame: 4, global frame: 3224, sim: 1.000
+case 19 target 19  matched episode: 19, local frame: 1, global frame: 3402, sim: 0.999
+case 20 target 20  matched episode: 20, local frame: 0, global frame: 3583, sim: 0.999
+case 21 target 21  matched episode: 21, local frame: 0, global frame: 3802, sim: 0.999
+case 22 target 22  matched episode: 22, local frame: 10, global frame: 4027, sim: 0.999
+case 23 target 23  matched episode: 23, local frame: 0, global frame: 4223, sim: 0.990
+case 24 target 24  matched episode: 24, local frame: 2, global frame: 4407, sim: 1.000
+case 25 target 25  matched episode: 25, local frame: 0, global frame: 4585, sim: 0.997
+case 26 target 26  matched episode: 26, local frame: 5, global frame: 4744, sim: 0.999
+case 27 target 27  matched episode: 27, local frame: 4, global frame: 4970, sim: 0.999
+case 28 target 28  matched episode: 28, local frame: 1, global frame: 5181, sim: 0.999
+case 29 target 29  matched episode: 29, local frame: 5, global frame: 5384, sim: 1.000
+case 30 target 30  matched episode: 30, local frame: 5, global frame: 5590, sim: 1.000
+threshold=0.75 OoD_cases n=8
+case 0 target 5  matched episode: 5, local frame: 1, global frame: 1004, sim: 0.974
+case 1 target 5  matched episode: 5, local frame: 0, global frame: 1003, sim: 0.954
+case 2 target 5  matched episode: 5, local frame: 1, global frame: 1004, sim: 0.961
+case 3 target 5  matched episode: 5, local frame: 0, global frame: 1003, sim: 0.945
+case 4 target 5  matched episode: 5, local frame: 4, global frame: 1007, sim: 0.922
+case 5 target 5  matched episode: 5, local frame: 4, global frame: 1007, sim: 0.833
+case 6 target 5  OOD detected, return a safe position
+case 7 target 5  OOD detected, return a safe position
+threshold=0.9 InD_cases n=31
+case 0 target 0  matched episode: 0, local frame: 2, global frame: 2, sim: 0.999
+case 1 target 1  matched episode: 1, local frame: 4, global frame: 239, sim: 1.000
+case 2 target 2  matched episode: 2, local frame: 0, global frame: 440, sim: 0.999
+case 3 target 3  matched episode: 3, local frame: 0, global frame: 621, sim: 0.999
+case 4 target 4  matched episode: 4, local frame: 1, global frame: 807, sim: 0.999
+case 5 target 5  matched episode: 5, local frame: 1, global frame: 1004, sim: 0.999
+case 6 target 6  matched episode: 6, local frame: 5, global frame: 1155, sim: 0.998
+case 7 target 7  matched episode: 7, local frame: 1, global frame: 1274, sim: 0.999
+case 8 target 8  matched episode: 8, local frame: 1, global frame: 1424, sim: 0.998
+case 9 target 9  matched episode: 9, local frame: 3, global frame: 1586, sim: 0.999
+case 10 target 10  matched episode: 10, local frame: 6, global frame: 1760, sim: 0.999
+case 11 target 11  matched episode: 11, local frame: 0, global frame: 1940, sim: 0.999
+case 12 target 12  matched episode: 12, local frame: 0, global frame: 2103, sim: 0.998
+case 13 target 13  matched episode: 13, local frame: 2, global frame: 2279, sim: 0.996
+case 14 target 14  matched episode: 14, local frame: 2, global frame: 2480, sim: 0.999
+case 15 target 15  matched episode: 15, local frame: 5, global frame: 2634, sim: 1.000
+case 16 target 16  matched episode: 16, local frame: 8, global frame: 2793, sim: 0.999
+case 17 target 17  matched episode: 17, local frame: 1, global frame: 2981, sim: 1.000
+case 18 target 18  matched episode: 18, local frame: 4, global frame: 3224, sim: 1.000
+case 19 target 19  matched episode: 19, local frame: 1, global frame: 3402, sim: 0.999
+case 20 target 20  matched episode: 20, local frame: 0, global frame: 3583, sim: 0.999
+case 21 target 21  matched episode: 21, local frame: 0, global frame: 3802, sim: 0.999
+case 22 target 22  matched episode: 22, local frame: 10, global frame: 4027, sim: 0.999
+case 23 target 23  matched episode: 23, local frame: 0, global frame: 4223, sim: 0.990
+case 24 target 24  matched episode: 24, local frame: 2, global frame: 4407, sim: 1.000
+case 25 target 25  matched episode: 25, local frame: 0, global frame: 4585, sim: 0.997
+case 26 target 26  matched episode: 26, local frame: 5, global frame: 4744, sim: 0.999
+case 27 target 27  matched episode: 27, local frame: 4, global frame: 4970, sim: 0.999
+case 28 target 28  matched episode: 28, local frame: 1, global frame: 5181, sim: 0.999
+case 29 target 29  matched episode: 29, local frame: 5, global frame: 5384, sim: 1.000
+case 30 target 30  matched episode: 30, local frame: 5, global frame: 5590, sim: 1.000
+threshold=0.9 OoD_cases n=8
+case 0 target 5  matched episode: 5, local frame: 1, global frame: 1004, sim: 0.974
+case 1 target 5  matched episode: 5, local frame: 0, global frame: 1003, sim: 0.954
+case 2 target 5  matched episode: 5, local frame: 1, global frame: 1004, sim: 0.961
+case 3 target 5  matched episode: 5, local frame: 0, global frame: 1003, sim: 0.945
+case 4 target 5  matched episode: 5, local frame: 4, global frame: 1007, sim: 0.922
+case 5 target 5  OOD detected, return a safe position
+case 6 target 5  OOD detected, return a safe position
+case 7 target 5  OOD detected, return a safe position
+threshold  dataset     n  correct  wrong  flagged
+     0.50  InD_cases  31       31      0        0
+     0.50  OoD_cases   8        6      2        0
+     0.75  InD_cases  31       31      0        0
+     0.75  OoD_cases   8        6      0        2
+     0.90  InD_cases  31       31      0        0
+     0.90  OoD_cases   8        5      0        3
+2026-12-19T15:06:45+08:00

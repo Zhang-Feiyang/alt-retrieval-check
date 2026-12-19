@@ -1,0 +1,19 @@
+2026-12-19T14:53:48+08:00
+CPU microbenchmark on preloaded image pairs, not the paper's MIT.
+3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ] Linux-6.18.64-x86_64-with-glibc2.41 x86_64 3 threads
+torch 2.7.1+cpu
+torchvision 0.22.1+cpu
+numpy 2.3.5
+cv2 5.1.0
+PIL 13.0.0
+zarr 2.18.7
+device cpu gamma 0.75
+warmup=1 x 31, timed=5 x 31. Wall clock: realtime_rollout incl. transforms, retrieval, Zarr action reads and string output to memory.
+0 completed warmup
+1 completed 76.28660522580645
+2 completed 70.83911322580646
+3 completed 63.311114741935484
+4 completed 62.57109522580645
+5 completed 64.51929219354838
+n, unit ms, mean, median, p95 (numpy linear) 155 67.50544412258064 62.483684 96.5961873
+2026-12-19T14:54:02+08:00

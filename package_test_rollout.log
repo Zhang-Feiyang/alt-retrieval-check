@@ -1,0 +1,96 @@
+Scoped NumPy scalar + int64 dtype loading. Running unmodified rollout.py.
+matched episode: 0, local frame: 2, global frame: 2, sim: 0.999
+[Test 0] Success! Matched Episode: 0
+matched episode: 1, local frame: 4, global frame: 239, sim: 1.000
+[Test 1] Success! Matched Episode: 1
+matched episode: 2, local frame: 0, global frame: 440, sim: 0.999
+[Test 2] Success! Matched Episode: 2
+matched episode: 3, local frame: 0, global frame: 621, sim: 0.999
+[Test 3] Success! Matched Episode: 3
+matched episode: 4, local frame: 1, global frame: 807, sim: 0.999
+[Test 4] Success! Matched Episode: 4
+matched episode: 5, local frame: 1, global frame: 1004, sim: 0.999
+[Test 5] Success! Matched Episode: 5
+matched episode: 6, local frame: 5, global frame: 1155, sim: 0.998
+[Test 6] Success! Matched Episode: 6
+matched episode: 7, local frame: 1, global frame: 1274, sim: 0.999
+[Test 7] Success! Matched Episode: 7
+matched episode: 8, local frame: 1, global frame: 1424, sim: 0.998
+[Test 8] Success! Matched Episode: 8
+matched episode: 9, local frame: 3, global frame: 1586, sim: 0.999
+[Test 9] Success! Matched Episode: 9
+matched episode: 10, local frame: 6, global frame: 1760, sim: 0.999
+[Test 10] Success! Matched Episode: 10
+matched episode: 11, local frame: 0, global frame: 1940, sim: 0.999
+[Test 11] Success! Matched Episode: 11
+matched episode: 12, local frame: 0, global frame: 2103, sim: 0.998
+[Test 12] Success! Matched Episode: 12
+matched episode: 13, local frame: 2, global frame: 2279, sim: 0.996
+[Test 13] Success! Matched Episode: 13
+matched episode: 14, local frame: 2, global frame: 2480, sim: 0.999
+[Test 14] Success! Matched Episode: 14
+matched episode: 15, local frame: 5, global frame: 2634, sim: 1.000
+[Test 15] Success! Matched Episode: 15
+matched episode: 16, local frame: 8, global frame: 2793, sim: 0.999
+[Test 16] Success! Matched Episode: 16
+matched episode: 17, local frame: 1, global frame: 2981, sim: 1.000
+[Test 17] Success! Matched Episode: 17
+matched episode: 18, local frame: 4, global frame: 3224, sim: 1.000
+[Test 18] Success! Matched Episode: 18
+matched episode: 19, local frame: 1, global frame: 3402, sim: 0.999
+[Test 19] Success! Matched Episode: 19
+matched episode: 20, local frame: 0, global frame: 3583, sim: 0.999
+[Test 20] Success! Matched Episode: 20
+matched episode: 21, local frame: 0, global frame: 3802, sim: 0.999
+[Test 21] Success! Matched Episode: 21
+matched episode: 22, local frame: 10, global frame: 4027, sim: 0.999
+[Test 22] Success! Matched Episode: 22
+matched episode: 23, local frame: 0, global frame: 4223, sim: 0.990
+[Test 23] Success! Matched Episode: 23
+matched episode: 24, local frame: 2, global frame: 4407, sim: 1.000
+[Test 24] Success! Matched Episode: 24
+matched episode: 25, local frame: 0, global frame: 4585, sim: 0.997
+[Test 25] Success! Matched Episode: 25
+matched episode: 26, local frame: 5, global frame: 4744, sim: 0.999
+[Test 26] Success! Matched Episode: 26
+matched episode: 27, local frame: 4, global frame: 4970, sim: 0.999
+[Test 27] Success! Matched Episode: 27
+matched episode: 28, local frame: 1, global frame: 5181, sim: 0.999
+[Test 28] Success! Matched Episode: 28
+matched episode: 29, local frame: 5, global frame: 5384, sim: 1.000
+[Test 29] Success! Matched Episode: 29
+matched episode: 30, local frame: 5, global frame: 5590, sim: 1.000
+[Test 30] Success! Matched Episode: 30
+
+========================================
+Total Cases: 31
+Successful Matches: 31
+Failed Matches: 0
+Match Success Rate: 100.00%
+========================================
+matched episode: 5, local frame: 1, global frame: 1004, sim: 0.974
+[Test 0] Success! Matched Episode: 5
+matched episode: 5, local frame: 0, global frame: 1003, sim: 0.954
+[Test 1] Success! Matched Episode: 5
+matched episode: 5, local frame: 1, global frame: 1004, sim: 0.961
+[Test 2] Success! Matched Episode: 5
+matched episode: 5, local frame: 0, global frame: 1003, sim: 0.945
+[Test 3] Success! Matched Episode: 5
+matched episode: 5, local frame: 4, global frame: 1007, sim: 0.922
+[Test 4] Success! Matched Episode: 5
+matched episode: 5, local frame: 4, global frame: 1007, sim: 0.833
+[Test 5] Success! Matched Episode: 5
+matched episode: 7, local frame: 12, global frame: 1285, sim: 0.587
+[Test 6] Fail! Matched Episode: 7
+matched episode: 6, local frame: 0, global frame: 1150, sim: 0.622
+[Test 7] Fail! Matched Episode: 6
+
+========================================
+Total Cases: 8
+Successful Matches: 6
+Failed Matches: 2
+Match Success Rate: 75.00%
+========================================
+Failed cases details (test_index → matched_episode):
+  Test 6 → matched 7
+  Test 7 → matched 6
